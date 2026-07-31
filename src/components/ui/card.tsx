@@ -7,7 +7,7 @@ type CardProps = {
   buttonVariant?: "primary" | "secondary" | "tertiary";
   imageSrc: string;
   imageAlt: string;
-  to:string;
+  
 };
 
 export function Card({ title, description, buttonLabel, buttonVariant = "primary", imageSrc, imageAlt="" }: CardProps) {
@@ -18,7 +18,6 @@ export function Card({ title, description, buttonLabel, buttonVariant = "primary
           src={imageSrc} alt={imageAlt || title} className="absolute inset-0 w-full h-full object-cover"
         />
     
-        
         <div className="absolute bottom-0 left-0 right-0 p-4">
          <div className="absolute bottom-0 left-0 right-0 bg-white/20 backdrop-blur-md border-t border-white/30 p-4">
         <h3 className="text-lg font-bold mb-1 text-white">{title}</h3>

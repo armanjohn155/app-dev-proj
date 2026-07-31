@@ -7,10 +7,10 @@ export default function HomePage(){
     
     <main >
       <div className="mt-25">
-          <p className="text-blue-900 text-6xl font-bold mb-2 text-shadow-md">Come and Explore!</p>
+          <p className="text-white text-9xl font-bold mb-2 text-shadow-md">Come and Explore!</p>
         </div>
         <div>
-          <NavLink to="/about" className="text-blue-900 text-sm hover:underline  ">here</NavLink>
+          <NavLink to="/about" className="text-white text-md hover:underlined">here</NavLink>
         </div>
     </main>
     
